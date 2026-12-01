@@ -12,19 +12,19 @@
   "background_color": "#eef1f4",
   "icons": [
     {
-      "src": "./icons/icon-192.png",
+      "src": "./icons/xmas/icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "./icons/icon-512.png",
+      "src": "./icons/xmas/icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "./icons/icon-maskable-512.png",
+      "src": "./icons/xmas/icon-maskable-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
@@ -38,7 +38,7 @@
       "url": "./?stamp=start",
       "icons": [
         {
-          "src": "./icons/icon-192.png",
+          "src": "./icons/xmas/icon-192.png",
           "sizes": "192x192",
           "type": "image/png"
         }
@@ -51,7 +51,7 @@
       "url": "./?stamp=end",
       "icons": [
         {
-          "src": "./icons/icon-192.png",
+          "src": "./icons/xmas/icon-192.png",
           "sizes": "192x192",
           "type": "image/png"
         }
